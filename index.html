@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>assignment 5</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav id="NavigationForAgai">
+    <a href="#" class="navigation-link">Home</a>
+    <a href="#" class="navigation-link">Projects</a>
+    <a href="#" class="navigation-link">Gallery</a>
+    <a href="#" class="navigation-link">Contact</a>
+  </nav>
+  
+  <h1 id="main-title">Symbat Saparbay</h1>
+  <p class="subtitle">Student • SE-2424 • Assignment 5</p>
+
+  <h2 class="section-heading">My favourite paintings from Hokusai</h2>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://sr.gallerix.ru/H/1089070578/785218085.jpg" alt="Lilies">
+      <h3>Lilies</h3>
+      <p>This painting isn't popular like others, but I like it because it has my favorite flowers —
+        lilies, symbolizing purity and harmony.</p>
+      <button>View More</button>
+    </div>
+
+    <div class="card">
+      <img src="https://annaeveart.ru/wp-content/uploads/2020/05/4-%D1%85%D1%80%D0%B0%D0%BC.jpg" alt="Gohyaku Rakanji Sazaido">
+      <h3>Gohyaku Rakanji Sazaido</h3>
+      <p>This painting belongs to the ukiyo-e style, popular during the Edo period (1603–1868). 
+        Hokusai deserves much credit for making landscape prints famous.</p>
+      <button>View More</button>
+    </div>
+
+    <div class="card">
+      <img src="https://annaeveart.ru/wp-content/uploads/2020/05/1-%D0%B2%D0%BE%D0%BB%D0%BD%D0%B0.jpeg" alt="The Great Wave off Kanagawa">
+      <h3>The Great Wave off Kanagawa</h3>
+      <p>"The Great Wave off Kanagawa" is the first painting in the "36 Views of Mount Fuji" series.
+        This series was so popular that over 5,000 copies were made.</p>
+      <button>View More</button>
+    </div>
+  </div>
+
+  <div class="grid-container">
+    <aside class="menu">
+      <h3>About Me</h3>
+      <p>Hello! I am Symbat, a student of Astana IT University.</p>
+      <h4>Hobbies</h4>
+      <ul class="hobby-list">
+        <li>Reading</li>
+        <li>Dancing</li>
+        <li>Fitness</li>
+      </ul>
+    </aside>
+
+    <section class="main-content">
+      <h3>Weekly Schedule</h3>
+      <table class="schedule-table">
+        <tr>
+          <th>Day</th>
+          <th>Activity</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Web Design Practice</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Algorithms</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Databases</td>
+        </tr>
+      </table>
+    </section>
+  </div>
+
+  <h2 class="section-heading">Gallery</h2>
+  <div class="gallery">
+    <img src="https://imagedelivery.net/O3WFf73JpL0l5z5Q_yyhTw/museum-backend.colby.edu/2025/04/Abercrombie_The-Church_1938.jpg/w=1200,quality=75,format=webp" alt="Gallery 1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2UciDMw_pZYlN7DCPAv5QIHKK526-OCambW0hR-aHILyLnklq9AfWXIWrjwr7dJn8Fk&usqp=CAU" alt="Gallery 2">
+    <img src="https://d7hftxdivxxvm.cloudfront.net/?height=580&quality=80&resize_to=fill&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FTPEIjGcoSmUJXAg2T4Wcuw%252Fcustom-Custom_Size___salvador-dali-the-persistence-of-memory-1931%2B2.jpg&width=869" alt="Gallery 3">
+    <img src="https://ages.com.au/wp-content/uploads/2024/07/Piece-3-ASM-The-root-of-all-things-scaled.jpg" alt="Gallery 4">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ7B2eTNNndeo274hbsVOzj3FMdcHEzyXn2TzcZEpFp3wuwnWCQEj26UJhaKt2BNbe6j8-uwG4nNXlGviilqLa7acABlvFQ_qheS-KBIzr60KUbEWdnNqcPmTO2kh8EJt1ruQlMg/s1600/0117.jpg" alt="Gallery 5">
+    <img src="https://cdn.mos.cms.futurecdn.net/zsbnP6sTVL2fwo47BNQ8jU.jpg" alt="Gallery 6">
+  </div>
+
+  <h2 class="section-heading">Contact Me</h2>
+  <form class="needs-validation contact-form" novalidate>
+    <div class="mb-3">
+      <label for="name" class="form-label">Your Name</label>
+      <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+      <div class="invalid-feedback">Please enter your name.</div>
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Your Email</label>
+      <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+      <div class="invalid-feedback">Please enter a valid email address.</div>
+    </div>
+
+    <div class="mb-3">
+      <label for="message" class="form-label">Your Message</label>
+      <textarea class="form-control" id="message" rows="4" placeholder="Write something..." required></textarea>
+      <div class="invalid-feedback">Please write your message.</div>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+
+  <footer style="margin-top: 30px; text-align: center; padding: 15px; background: rgb(100,120,160); color: white; border-radius: 8px;">
+    2025 | Symbat Saparbay | AITU
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    (() => {
+      'use strict'
+      const forms = document.querySelectorAll('.needs-validation')
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+  </script>
+
+</body>
+</html>
